@@ -1,2 +1,6 @@
-if __name__ == '__main__':
+if __name__ == "__main__":
     print("Hello")
+    print(
+        "Hello this is a very long string"
+        + "kowokdawökdwdddddddddddddddddddddddddddddddaöokdwaökdwaökdwaö"
+    )
